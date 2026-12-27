@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "temporal-docs": {
+      "type": "http",
+      "url": "https://docs.temporal.io/api/mcp"
+    }
+  }
+}

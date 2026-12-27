@@ -1,0 +1,20 @@
+{
+  "name": "Decepticon with Temporal",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "22"
+    },
+    "ghcr.io/devcontainers/features/python:1": {
+      "version": "3.13"
+    }
+  },
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "remoteEnv": {
+    "TEMPORAL_CLI_CONFIG_DIR": "/home/vscode/.config/temporal"
+  },
+  "forwardPorts": [
+    7233
+  ]
+}
