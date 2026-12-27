@@ -13,7 +13,8 @@ __pycache__/
 *$py.class
 
 # IDE and Editor
-.vscode/
+.vscode/*
+!.vscode/mcp.json
 .idea/
 *.swp
 *.swo
